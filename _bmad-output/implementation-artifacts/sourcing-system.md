@@ -1,8 +1,8 @@
 # Système de Sourcing — Achat-Revente 94 + Paris
 
-> **Mise à jour 2026-04-01** : Zones modifiées — 93 retiré (trop loin de Vitry), tout Paris ajouté (20 arrondissements). Viagers exclus automatiquement. Ce document conserve les données historiques du 93 pour référence.
+> **Mise à jour 2026-04-01** : Zones modifiées — 93 retiré (trop loin de Vitry), tout Paris ajouté (20 arrondissements). Viagers, nue-propriété et biens loués exclus automatiquement. Ce document conserve les données historiques du 93 pour référence.
 
-**Profil** : Budget 250k€ total (achat + réno + frais) | Cible : T2 30-50m² DPE F/G | Zone : 94 + Bagneux (92) + tout Paris | Exclusion : viagers
+**Profil** : Budget 250k€ total (achat + réno + frais) | Cible : T2 30-50m² DPE F/G | Zone : 94 + Bagneux (92) + tout Paris | Exclusion : viagers, nue-propriété, biens loués/occupés
 
 ---
 

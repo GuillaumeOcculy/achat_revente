@@ -97,7 +97,7 @@ Le timing est favorable : Vitry en baisse de -7%, GPE L15 qui arrive fin 2026, p
 - Alertes Telegram avec fiche formatée (score, marge nette, lien, contact)
 - Base Supabase : tables `annonces` + `historique_prix`
 - Zones configurées : 94 entier + Bagneux (92) + tout Paris (20 arrondissements)
-- Exclusion automatique des viagers (titre, description, nom agence)
+- Exclusion automatique : viagers, nue-propriété, usufruit, biens loués/occupés
 
 *Voir la section [Project Scoping & Phased Development](#project-scoping--phased-development) pour le détail des phases Growth, Vision, must-have/nice-to-have et l'analyse de risques.*
 

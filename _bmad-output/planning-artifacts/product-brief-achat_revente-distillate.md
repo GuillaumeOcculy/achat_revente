@@ -66,7 +66,7 @@ La fiche doit inclure une estimation de marge nette intégrant :
 - Département 94 entier (Vitry, Ivry, Champigny, Choisy, Cachan, Arcueil, Villejuif, Kremlin-Bicêtre, Joinville, Nogent, Fontenay, Maisons-Alfort...)
 - 92 : Bagneux (code INSEE 92007)
 - Paris : tous les arrondissements (75101 à 75120)
-- Exclusion automatique des viagers (titre, description, nom agence)
+- Exclusion automatique : viagers, nue-propriété, usufruit, biens loués/occupés (détection dans titre, description, nom agence)
 
 ## Communes prioritaires (sourcing-system.md)
 

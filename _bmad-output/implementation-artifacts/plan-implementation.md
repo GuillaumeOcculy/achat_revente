@@ -30,7 +30,7 @@
 
 ### 2a. Polling MoteurImmo
 - [ ] Cron toutes les 30 min, pause 3h-9h
-- [ ] HTTP Request POST `/api/ads` avec les filtres du PRD (zones 94 + Bagneux 92 + tout Paris, priceMax 250k, exclusion viagers)
+- [ ] HTTP Request POST `/api/ads` avec les filtres du PRD (zones 94 + Bagneux 92 + tout Paris, priceMax 250k, exclusion viagers/nue-propriété/loués)
 - [ ] Tester : vérifier qu'on reçoit des annonces JSON
 
 ### 2b. Dédoublonnage
