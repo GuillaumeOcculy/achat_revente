@@ -26,17 +26,13 @@ const BONUS_LOCALISATION = {
   'Cachan': 70,
   'Arcueil': 65,
   'Villejuif': 80,
-  'Pantin': 60,
-  'Montreuil': 55,
   'Le Kremlin-Bicêtre': 65,
   // Priorité 3 — opportuniste
-  'Le Pré-Saint-Gervais': 50,
-  'Les Lilas': 45,
   'Joinville-le-Pont': 50,
   'Nogent-sur-Marne': 45,
   'Fontenay-sous-Bois': 50,
   'Maisons-Alfort': 55,
-  // Paris
+  // Paris — tous arrondissements
   'Paris': 40,
 };
 

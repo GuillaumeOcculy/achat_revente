@@ -36,7 +36,7 @@ Le résultat : des heures perdues, des opportunités ratées, et des décisions 
 
 Un pipeline automatisé en 5 étapes, orchestré par n8n :
 
-**1. Collecte** — Polling toutes les 30 minutes via l'API MoteurImmo (56+ plateformes agrégées, dédoublonnées), avec pause nocturne de 3h à 9h. Filtres pré-configurés : vente, appartements/maisons, zones 94 + 92 sud + 93 est + Paris (13e, 18e, 19e, 20e), prix max 250k EUR.
+**1. Collecte** — Polling toutes les 30 minutes via l'API MoteurImmo (56+ plateformes agrégées, dédoublonnées), avec pause nocturne de 3h à 9h. Filtres pré-configurés : vente, appartements/maisons, zones 94 + Bagneux (92) + tout Paris, prix max 250k EUR. Exclusion automatique des viagers.
 
 **2. Détection de signaux vendeurs** — Croisement avec l'endpoint `/api/deletedAds` (gratuit) pour identifier les annonces retirées puis republiées : signal fort de motivation vendeur, plus fiable que l'ancienneté seule.
 
@@ -91,7 +91,8 @@ Un pipeline automatisé en 5 étapes, orchestré par n8n :
 - Enrichissement DVF pour les biens score > 60, avec calcul de marge nette (frais notaire + réno + portage + fiscalité)
 - Alertes Telegram avec fiche formatée incluant marge nette estimée
 - Base Supabase avec tables `annonces` + `historique_prix`
-- Zones : département 94 + communes ciblées 92/93 + Paris 13e/18e/19e/20e
+- Zones : département 94 + Bagneux (92) + tout Paris (20 arrondissements)
+- Exclusion automatique des viagers
 - Calibration manuelle du scoring sur 20-30 annonces réelles
 
 ### V2 (optimisation — mois 2-3)

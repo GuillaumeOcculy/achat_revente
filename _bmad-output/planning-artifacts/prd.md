@@ -96,7 +96,8 @@ Le timing est favorable : Vitry en baisse de -7%, GPE L15 qui arrive fin 2026, p
 - Enrichissement DVF pour biens score > 60 + calcul marge nette complète
 - Alertes Telegram avec fiche formatée (score, marge nette, lien, contact)
 - Base Supabase : tables `annonces` + `historique_prix`
-- Zones configurées : 94 entier + Bagneux (92) + Pantin, Montreuil, Pré-Saint-Gervais, Les Lilas (93) + Paris 13e/18e/19e/20e
+- Zones configurées : 94 entier + Bagneux (92) + tout Paris (20 arrondissements)
+- Exclusion automatique des viagers (titre, description, nom agence)
 
 *Voir la section [Project Scoping & Phased Development](#project-scoping--phased-development) pour le détail des phases Growth, Vision, must-have/nice-to-have et l'analyse de risques.*
 

@@ -65,14 +65,14 @@ La fiche doit inclure une estimation de marge nette intégrant :
 
 - Département 94 entier (Vitry, Ivry, Champigny, Choisy, Cachan, Arcueil, Villejuif, Kremlin-Bicêtre, Joinville, Nogent, Fontenay, Maisons-Alfort...)
 - 92 : Bagneux (code INSEE 92007)
-- 93 : Pantin (93055), Montreuil (93048), Le Pré-Saint-Gervais (93059), Les Lilas (93045)
-- Paris : 13e (75113), 18e (75118), 19e (75119), 20e (75120) — studios opportunistes uniquement (T2 hors budget à Paris)
+- Paris : tous les arrondissements (75101 à 75120)
+- Exclusion automatique des viagers (titre, description, nom agence)
 
 ## Communes prioritaires (sourcing-system.md)
 
 - **Priorité 1** (budget confortable, T2 40m² passoire < 140k EUR) : Vitry, Champigny, Choisy, Ivry
-- **Priorité 2** (budget serré, T2 35m² < 160k EUR) : Bagneux, Cachan, Arcueil, Villejuif, Pantin, Montreuil, Kremlin-Bicêtre
-- **Priorité 3** (opportuniste) : Le Pré-Saint-Gervais, Les Lilas, Joinville, Nogent, Fontenay, Maisons-Alfort
+- **Priorité 2** (budget serré, T2 35m² < 160k EUR) : Bagneux, Cachan, Arcueil, Villejuif, Kremlin-Bicêtre
+- **Priorité 3** (opportuniste) : Joinville, Nogent, Fontenay, Maisons-Alfort
 - Micro-quartiers à éviter documentés pour chaque commune (cités, grands ensembles)
 
 ## Points d'attention issus des revues

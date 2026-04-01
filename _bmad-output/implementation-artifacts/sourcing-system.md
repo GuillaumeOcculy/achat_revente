@@ -1,6 +1,8 @@
 # Système de Sourcing — Achat-Revente 94 + Paris
 
-**Profil** : Budget 250k€ total (achat + réno + frais) | Cible : T2 30-50m² DPE F/G | Zone : 94 + 92 sud + 93 est + Paris (studios opportunistes)
+> **Mise à jour 2026-04-01** : Zones modifiées — 93 retiré (trop loin de Vitry), tout Paris ajouté (20 arrondissements). Viagers exclus automatiquement. Ce document conserve les données historiques du 93 pour référence.
+
+**Profil** : Budget 250k€ total (achat + réno + frais) | Cible : T2 30-50m² DPE F/G | Zone : 94 + Bagneux (92) + tout Paris | Exclusion : viagers
 
 ---
 
